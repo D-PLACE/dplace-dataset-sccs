@@ -7015,16 +7015,16 @@ SCCS1338,NA,Missing data,NA
 SCCS1338,0,Girls do not do this task,Girls do not do this task
 SCCS1338,1,The most important task for girls,The most important task for girls
 SCCS1338,2,"Girls commonly do the task, but not their most important","Girls commonly do the task, but not their most important"
-SCCS1338,3,"Girls rarely do, or usually done by boys","Girls rarely do, or usually done by girls"
+SCCS1338,3,"Girls rarely do, or usually done by boys","Girls rarely do, or usually done by boys"
 SCCS1339,NA,Missing data,NA
 SCCS1339,0,Girls do not do this task,Girls do not do this task
 SCCS1339,2,"Girls commonly do the task, but not their most important","Girls commonly do the task, but not their most important"
-SCCS1339,3,"Girls rarely do, or usually done by boys","Girls rarely do, or usually done by girls"
+SCCS1339,3,"Girls rarely do, or usually done by boys","Girls rarely do, or usually done by boys"
 SCCS1340,NA,Missing data,NA
 SCCS1340,0,Girls do not do this task,Girls do not do this task
 SCCS1340,1,The most important task for girls,The most important task for girls
 SCCS1340,2,"Girls commonly do the task, but not their most important","Girls commonly do the task, but not their most important"
-SCCS1340,3,"Girls rarely do, or usually done by boys","Girls rarely do, or usually done by girls"
+SCCS1340,3,"Girls rarely do, or usually done by boys","Girls rarely do, or usually done by boys"
 SCCS1341,NA,Missing data,NA
 SCCS1341,0,Girls do not do this task,Girls do not do this task
 SCCS1341,2,"Girls commonly do the task, but not their most important","Girls commonly do the task, but not their most important"
@@ -7474,8 +7474,8 @@ SCCS1429,0,Boys do not do this task,Boys do not do this task
 SCCS1429,1,The most important task for boys,The most important task for boys
 SCCS1429,2,"Boys commonly do the task, but not their most important","Boys commonly do the task, but not their most important"
 SCCS1430,NA,Missing data,NA
-SCCS1430,0,Boys do not do this task,Girls do not do this task
-SCCS1430,2,"Boys commonly do the task, but not their most important","Girls commonly do the task, but not their most impportant"
+SCCS1430,0,Boys do not do this task,Boys do not do this task
+SCCS1430,2,"Boys commonly do the task, but not their most important","Boys commonly do the task, but not their most important"
 SCCS1431,NA,Missing data,NA
 SCCS1431,0,Girls do not do this task,Girls do not do this task
 SCCS1431,2,"Girls commonly do the task, but not their most important","Girls commonly do the task, but not their most important"
@@ -7483,9 +7483,9 @@ SCCS1432,NA,Missing data,NA
 SCCS1432,0,Girls do not do this task,Girls do not do this task
 SCCS1432,2,"Girls commonly do the task, but not their most important","Girls commonly do the task, but not their most important"
 SCCS1433,NA,Missing data,NA
-SCCS1433,0,Girls do not do this task,Girls do not di this task
+SCCS1433,0,Girls do not do this task,Girls do not do this task
 SCCS1433,2,"Girls commonly do the task, but not their most important","Girls commonly do the task, but not their most important"
-SCCS1433,3,"Girls rarely do, or usually done by boys","Girls rarely do, or usually done by girls"
+SCCS1433,3,"Girls rarely do, or usually done by boys","Girls rarely do, or usually done by boys"
 SCCS1434,NA,Missing data,NA
 SCCS1434,0,Girls do not do this task,Girls do not do this task
 SCCS1434,1,The most important task for girls,The most important task for girls
@@ -7630,14 +7630,14 @@ SCCS1462,1,Yes/Present,Yes/Present
 SCCS1463,NA,Missing data,NA
 SCCS1463,0,Activity not present,Activity not present
 SCCS1463,1,Men Only,Men only
-SCCS1463,2,Men Predominant,Men Preodominant
+SCCS1463,2,Men Predominant,Men Predominant
 SCCS1463,5,Women Only,Women only
 SCCS1463,6,Not an Adult Task,Not an Adult Task
 SCCS1463,10,Slaves Only,Slaves only
 SCCS1464,NA,Missing data,NA
 SCCS1464,0,Activity not present,Activity not present
 SCCS1464,1,Men Only,Men only
-SCCS1464,2,Men Predominant,Men Prodominant
+SCCS1464,2,Men Predominant,Men Predominant
 SCCS1464,3,Men and Women Equal,Men and women equal
 SCCS1464,4,Women Predominant,Women predominant
 SCCS1464,5,Women Only,Women only
@@ -7726,9 +7726,9 @@ SCCS1480,0,Boys do not do this task,Boys do not do this task
 SCCS1480,1,The most important task for boys,The most important task for boys
 SCCS1480,2,"Boys commonly do the task, but not their most important","Boys commonly do the task, but not their most important"
 SCCS1481,NA,Missing data,NA
-SCCS1481,0,Girls do not do this task,Boys do not do this task
-SCCS1481,2,"Girls commonly do the task, but not their most important","Boys commonly do the task, but not their most important"
-SCCS1481,3,"Girls rarely do, or usually done by boys","Boys rarely do, or usually done by girls"
+SCCS1481,0,Girls do not do this task,Girls do not do this task
+SCCS1481,2,"Girls commonly do the task, but not their most important","Girls commonly do the task, but not their most important"
+SCCS1481,3,"Girls rarely do, or usually done by boys","Girls rarely do, or usually done by boys"
 SCCS1482,NA,Missing data,NA
 SCCS1482,0,Boys do not do this task,Boys do not do this task
 SCCS1482,1,The most important task for boys,The most important tsk for boys
@@ -7855,24 +7855,24 @@ SCCS1507,1,"Yes, children do this","Yes, children do  this"
 SCCS1507,2,"No, children do not do this","No, Children do not do this"
 SCCS1508,NA,Missing data,NA
 SCCS1508,0,Boys do not do this task,Boys do not do this task
-SCCS1508,1,The most important task for boys,The most important task for girls
-SCCS1508,2,"Boys commonly do the task, but not their most important","Girls commonly do the task, but not their most important"
-SCCS1508,3,"Boys rarely do, or usually done by girls","Girls rarely do, or usually done by girls"
+SCCS1508,1,The most important task for boys,The most important task for boys
+SCCS1508,2,"Boys commonly do the task, but not their most important","Boys commonly do the task, but not their most important"
+SCCS1508,3,"Boys rarely do, or usually done by girls","Boys rarely do, or usually done by girls"
 SCCS1509,NA,Missing data,NA
 SCCS1509,0,Girls do not do this task,Girls do not do this task
-SCCS1509,1,The most important task for girls,The most important task for boys
+SCCS1509,1,The most important task for girls,The most important task for girls
 SCCS1509,2,"Girls commonly do the task, but not their most important","Girls commonly do the task, but not their most important"
-SCCS1509,3,"Girls rarely do, or usually done by boys","Girls rarely do, or usually done by girls"
+SCCS1509,3,"Girls rarely do, or usually done by boys","Girls rarely do, or usually done by boys"
 SCCS1510,NA,Missing data,NA
-SCCS1510,0,Boys do not do this task,Boys so not do this task
-SCCS1510,1,The most important task for boys,The most important task for girls
+SCCS1510,0,Boys do not do this task,Boys do not do this task
+SCCS1510,1,The most important task for boys,The most important task for boys
 SCCS1510,2,"Boys commonly do the task, but not their most important","Boys commonly do the task, but not their most important"
 SCCS1510,3,"Boys rarely do, or usually done by girls","Boys rarely do, or usually done by girls"
 SCCS1511,NA,Missing data,NA
 SCCS1511,0,Girls do not do this task,Girls do not do this task
 SCCS1511,1,The most important task for girls,"Girls commonly do the task, but not their most important"
 SCCS1511,2,"Girls commonly do the task, but not their most important","Girls commonly do the task, but not their most important_duplicated_2"
-SCCS1511,3,"Girls rarely do, or usually done by boys","Girls rarely do, or usually done by girls"
+SCCS1511,3,"Girls rarely do, or usually done by boys","Girls rarely do, or usually done by boys"
 SCCS1512,NA,Missing data,NA
 SCCS1512,0,"None (e.g.,Activity not present)","None (e.g., Activity not present)"
 SCCS1512,1,Common or important adult task,Common or important adult task
@@ -8038,7 +8038,7 @@ SCCS1547,9,"Girls, No Data on Boys","Girls, no data on boys"
 SCCS1548,NA,Missing data,NA
 SCCS1548,0,Children this age do not do task,Children this age do not do task
 SCCS1548,2,Girls this age,Girls this age
-SCCS1548,3,Boys and Girls this age,Boys and GIirls this age
+SCCS1548,3,Boys and Girls this age,Boys and Girls this age
 SCCS1549,NA,Missing data,NA
 SCCS1549,0,Children this age do not do task,Children this age do not do task
 SCCS1549,1,Boys this age,Boys this age
@@ -8069,9 +8069,9 @@ SCCS1554,0,Activity not present,Activity not present
 SCCS1554,1,"Yes, Children do this","Yes, Children do thsi"
 SCCS1554,2,"No, Children do not do this","No, Children do not do this"
 SCCS1555,NA,Missing data,NA
-SCCS1555,0,Boys do not do this task,Girls do not do this task
+SCCS1555,0,Boys do not do this task,Boys do not do this task
 SCCS1555,2,"Boys commonly do the task, but not their most important","Boys commonly do the task, but not their most important"
-SCCS1555,3,"Boys rarely do, or usually done by girls","Girls rarely do, or usually done by boys"
+SCCS1555,3,"Boys rarely do, or usually done by girls","Boys rarely do, or usually done by girls"
 SCCS1556,NA,Missing data,NA
 SCCS1556,0,Girls do not do this task,Girls do not do this task
 SCCS1556,2,"Girls commonly do the task, but not their most important","Girls commonly do the task, but not their most important"
@@ -8365,7 +8365,7 @@ SCCS1623,3,"Boys rarely do, or usually done by girls","Boys rarely do, or usuall
 SCCS1624,NA,Missing data,NA
 SCCS1624,1,The most important task for Girls,The most important task for girls
 SCCS1624,2,"Girls commonly do the task, but not their most important","Girls commonly do the task, but not their most important"
-SCCS1624,3,"Girls rarely do, or usually done by boys","Girls rarely do, or usually done by girls"
+SCCS1624,3,"Girls rarely do, or usually done by boys","Girls rarely do, or usually done by boys"
 SCCS1625,NA,Missing data,NA
 SCCS1625,1,Common or important adult task,Common or important adult task
 SCCS1625,2,"Not preferred by adults, considered childs task","Not preferred by adults, considered child's task"

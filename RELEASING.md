@@ -2,7 +2,7 @@
 
 
 ```shell
-cldfbench makecldf cldfbench_sccs.py --with-zenodo --with-cldfreadme --glottolog-version v5.2
+cldfbench makecldf cldfbench_sccs.py --with-zenodo --with-cldfreadme --glottolog-version v5.4
 pytest
 ```
 
