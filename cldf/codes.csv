@@ -1295,7 +1295,7 @@ SCCS213-10,SCCS213,Virilocal,"Virilocal. Equivalent to ""patrilocal"" but confin
 SCCS214-NA,SCCS214,Missing data,Missing data,99
 SCCS214-1,SCCS214,Wife to husband,"Wife to husband's group (patrilocal, virilocal) or wife to husband's mother's brother's household (avunculocal)",1
 SCCS214-2,SCCS214,Ambi/neo-local,Couple to either group or neolocal,2
-SCCS214-3,SCCS214,Husband to wife,Husband to wifeâ€™s group,3
+SCCS214-3,SCCS214,Husband to wife,Husband to wife's group,3
 SCCS214-9,SCCS214,Separate,"Nonestablishment of a common household, i.e., where both spouses remain in their natal households, sometimes called ""duolocal"" or ""natolocal"" residence",9
 SCCS215-NA,SCCS215,Missing data,Missing data,99
 SCCS215-1,SCCS215,Avunculocal,"Avunculocal, i.e., normal residence with or near the maternal uncle or other male matrilineal kinsmen of the husband",1
@@ -1323,7 +1323,7 @@ SCCS217-11,SCCS217,No alternate,No alternate form,11
 SCCS218-NA,SCCS218,Missing data,Missing data,99
 SCCS218-1,SCCS218,Wife to husband,"Wife to husband's group (patrilocal, virilocal) or wife to husband's mother's brother's household (avunculocal)",1
 SCCS218-2,SCCS218,Ambi/neo-local,Couple to either group or neolocal,2
-SCCS218-3,SCCS218,Husband to wife,Husband to wifeâ€™s group,3
+SCCS218-3,SCCS218,Husband to wife,Husband to wife's group,3
 SCCS218-4,SCCS218,Separate,No common residence,4
 SCCS218-9,SCCS218,No alternate,No alternate form,9
 SCCS219-NA,SCCS219,Missing data,Missing data,99

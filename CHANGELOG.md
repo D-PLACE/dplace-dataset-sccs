@@ -4,6 +4,12 @@ Earlier versions of this dataset have been released as part of the
 [D-PLACE/dplace-data](https://doi.org/10.5281/zenodo.596376) dataset.
 
 
+## Unreleased
+
+- Fixed several issues regarding code labels.
+- Recreated dataset using Glottolog v5.4 as reference.
+
+
 ## [v3.3]
 
 Removed two categories from variables SCCS213 and SCCS215 (related to marital residence), which
