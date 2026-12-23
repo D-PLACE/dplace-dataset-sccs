@@ -4,7 +4,7 @@ Earlier versions of this dataset have been released as part of the
 [D-PLACE/dplace-data](https://doi.org/10.5281/zenodo.596376) dataset.
 
 
-## Unreleased
+## [v3.4]
 
 - Fixed several issues regarding code labels.
 - Recreated dataset using Glottolog v5.4 as reference.
