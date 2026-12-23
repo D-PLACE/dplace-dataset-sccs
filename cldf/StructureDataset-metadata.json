@@ -23,7 +23,7 @@
         {
             "rdf:about": "https://github.com/D-PLACE/dplace-dataset-sccs",
             "rdf:type": "prov:Entity",
-            "dc:created": "v3.3-1-g3300e99",
+            "dc:created": "v3.3-2-g8d66b03",
             "dc:title": "Repository"
         },
         {

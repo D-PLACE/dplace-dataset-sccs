@@ -8878,9 +8878,9 @@ SCCS1683,1,"Low threat of famine in the 25-year time period - food is reported t
 SCCS1683,2,original code 1.5,Moderate threat of severe natural disrupters of food supply
 SCCS1683,3,"Moderate threat of famine - there is no reported famine during the 25-year time period, but the ethnographer states that there is an ever present threat of famine (original code 2)",Moderately high threat of severe natural disrupters food sup
 SCCS1683,4,Moderately high threat of famine - one famine occurred during the 25-year time period (original code 3),high
-SCCS1683,5,original code 3.5,Don't know
+SCCS1683,5,original code 3.5,original code 3.5
 SCCS1683,6,High - more than one famine occurred during the 25-year time period (original code 4),High - more than one famine/the 25-year time period
-SCCS1683,8,8,8
+SCCS1683,8,Don't know,Don't know
 SCCS1684,NA,Missing data,NA
 SCCS1684,0,No resolved rating,No resolved rating
 SCCS1684,1,Low threat of severe natural disrupters of the food supply,Low threat of severre natural disrupters of the food supply
