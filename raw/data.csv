@@ -178128,8 +178128,8 @@ SCCS71,Nondwin village,1948,SCCS1756,553,"nash1965 [14]: The population of Nondw
 SCCS72,"Tribe, Northwestern Laos",1938,SCCS1756,56,izikowitz1951 [41]: The average number of inhabitants to a village is only 56.ximal ef,izikowitz1951:41,Source: dat5 v1756,Date corrected with v1714-v1715
 SCCS73,Red River Delta in Tonkin,NA,SCCS1756,NA,,,Source: dat5 v1756,Date corrected with v1714-v1715
 SCCS74,Ko-Sier village,NA,SCCS1756,NA,,,Source: dat5 v1756,Date corrected with v1714-v1715
-SCCS75,"City of Angkor, Capital",1296,SCCS1756,99999,"audric1972 [154]: A million people once lived in this city [Angkor] and walked, drove or were borne through the streets, passed through the ceremonial gates, watched the sculptors at work. ... Some historians put the figure as high as 2 million.
-[As there is not enough space in the code field, 99,999, the highest possible number in the available space is given.]
+SCCS75,"City of Angkor, Capital",1296,SCCS1756,1000000,"audric1972 [154]: A million people once lived in this city [Angkor] and walked, drove or were borne through the streets, passed through the ceremonial gates, watched the sculptors at work. ... Some historians put the figure as high as 2 million.
+[As there is not enough space in the code field, 99,999, the highest possible number in the available space was given. - Updated to 1,000,000 per the quote]
 nt leur",audric1972:154,Source: dat5 v1756,Date corrected with v1714-v1715
 SCCS76,Bang Chan village,NA,SCCS1756,NA,,,Source: dat5 v1756,Date corrected with v1714-v1715
 SCCS77,Jehai Group or subtribe,1925,SCCS1756,30,"schebestea1952b [165]: Die Semang leben in der Regel in kleinen Sippenverbänden, die gewöhnlich durchschnittlich dreißig Köpfe stark sind.n. Relat",schebestea1952b:165,Source: dat5 v1756,Date corrected with v1714-v1715
@@ -297114,8 +297114,8 @@ SCCS1,Gei/Khauan tribe,1860,SCCS803,NA,,,Source: dat5 v803,
 SCCS10,Morogoro District,1925,SCCS803,NA,,,Source: dat5 v803,
 SCCS100,Ravenga District,1930,SCCS803,12,,,Source: dat5 v803,
 SCCS101,Bunlap village,1953,SCCS803,NA,,,Source: dat5 v803,
-SCCS102,"Bau Chiefdom, Vanua Levu",1840,SCCS803,99,,,Source: dat5 v803,
-SCCS103,Neje Chiefdom,1845,SCCS803,99,,,Source: dat5 v803,
+SCCS102,"Bau Chiefdom, Vanua Levu",1840,SCCS803,156,,,Source: dat5 v803,"From the paper: 'The actual length of the fieldwork for ethnographers who exceeded 99 months in the field are: Ajie, 25 years; Andamanese, 11 years; Gheg Albanians, 13 years; Lengua, 20 years; Mbau Fijians, 13 years, and Santal, 11 years.'"
+SCCS103,Neje Chiefdom,1845,SCCS803,300,,,Source: dat5 v803,"From the paper: 'The actual length of the fieldwork for ethnographers who exceeded 99 months in the field are: Ajie, 25 years; Andamanese, 11 years; Gheg Albanians, 13 years; Lengua, 20 years; Mbau Fijians, 13 years, and Santal, 11 years.'"
 SCCS104,Nga Puhi Tribe,1820,SCCS803,NA,,,Source: dat5 v803,
 SCCS105,Te-i'i Chiefdom S.W. Nuku Hiva,1800,SCCS803,12,,,Source: dat5 v803,
 SCCS106,Aana in Western Upolu Island,1829,SCCS803,NA,,,Source: dat5 v803,
@@ -297202,7 +297202,7 @@ SCCS179,Village of Sao Domingo,1958,SCCS803,5,,,Source: dat5 v803,
 SCCS18,City and environs of Abomey,1890,SCCS803,5,,,Source: dat5 v803,
 SCCS180,Duque de Caxias Reservation,1932,SCCS803,13,,,Source: dat5 v803,
 SCCS181,S. Mato Grosso & adj. Paraguay,1890,SCCS803,NA,,,Source: dat5 v803,
-SCCS182,Those in contact with mission,1889,SCCS803,99,,,Source: dat5 v803,
+SCCS182,Those in contact with mission,1889,SCCS803,240,,,Source: dat5 v803,"From the paper: 'The actual length of the fieldwork for ethnographers who exceeded 99 months in the field are: Ajie, 25 years; Andamanese, 11 years; Gheg Albanians, 13 years; Lengua, 20 years; Mbau Fijians, 13 years, and Santal, 11 years.'"
 SCCS183,Those in contact with mission,1750,SCCS803,NA,,,Source: dat5 v803,
 SCCS184,Vicinity of Temuco,1950,SCCS803,10,,,Source: dat5 v803,
 SCCS185,Equestrian,1870,SCCS803,NA,,,Source: dat5 v803,
@@ -297239,7 +297239,7 @@ SCCS44,Kingdom of Judea,-621,SCCS803,NA,,,Source: dat5 v803,
 SCCS45,City and environs of Babylon,-1750,SCCS803,NA,,,Source: dat5 v803,
 SCCS46,Unspecified,1913,SCCS803,NA,,,Source: dat5 v803,
 SCCS47,Northern Anatolian Plateau,1950,SCCS803,78,,,Source: dat5 v803,
-SCCS48,Mountain Gheg of No. Albania,1910,SCCS803,99,,,Source: dat5 v803,
+SCCS48,Mountain Gheg of No. Albania,1910,SCCS803,156,,,Source: dat5 v803,"From the paper: 'The actual length of the fieldwork for ethnographers who exceeded 99 months in the field are: Ajie, 25 years; Andamanese, 11 years; Gheg Albanians, 13 years; Lengua, 20 years; Mbau Fijians, 13 years, and Santal, 11 years.'"
 SCCS49,City and environs of Rome,110,SCCS803,NA,,,Source: dat5 v803,
 SCCS5,Bailundo subtribe,1890,SCCS803,60,,,Source: dat5 v803,
 SCCS50,Village of Vera de Bidasoa,1934,SCCS803,10,,,Source: dat5 v803,
@@ -297255,7 +297255,7 @@ SCCS59,Mohla village,1950,SCCS803,60,,,Source: dat5 v803,
 SCCS6,Feshi territory lineage center,1920,SCCS803,18,,,Source: dat5 v803,
 SCCS60,Hill Maria,1938,SCCS803,48,,,Source: dat5 v803,
 SCCS61,Tribe,1900,SCCS803,NA,,,Source: dat5 v803,
-SCCS62,Bankura and Berghum Districts,1940,SCCS803,99,,,Source: dat5 v803,
+SCCS62,Bankura and Berghum Districts,1940,SCCS803,132,,,Source: dat5 v803,"From the paper: 'The actual length of the fieldwork for ethnographers who exceeded 99 months in the field are: Ajie, 25 years; Andamanese, 11 years; Gheg Albanians, 13 years; Lengua, 20 years; Mbau Fijians, 13 years, and Santal, 11 years.'"
 SCCS63,Village and environs of Senapur,1945,SCCS803,NA,,,Source: dat5 v803,
 SCCS64,Hunza State,1934,SCCS803,14,,,Source: dat5 v803,
 SCCS65,Great Horde,1885,SCCS803,NA,,,Source: dat5 v803,
@@ -297273,7 +297273,7 @@ SCCS75,"City of Angkor, Capital",1292,SCCS803,NA,,,Source: dat5 v803,
 SCCS76,Bang Chan village,1955,SCCS803,22,,,Source: dat5 v803,
 SCCS77,Jehai Group or subtribe,1925,SCCS803,12,,,Source: dat5 v803,
 SCCS78,Car Nicobar of North Islands,1870,SCCS803,NA,,,Source: dat5 v803,
-SCCS79,Aka-Bea of South Andaman,1860,SCCS803,99,,,Source: dat5 v803,
+SCCS79,Aka-Bea of South Andaman,1860,SCCS803,132,,,Source: dat5 v803,"From the paper: 'The actual length of the fieldwork for ethnographers who exceeded 99 months in the field are: Ajie, 25 years; Andamanese, 11 years; Gheg Albanians, 13 years; Lengua, 20 years; Mbau Fijians, 13 years, and Santal, 11 years.'"
 SCCS8,Age villages of Mwaya and Masoko,1934,SCCS803,48,,,Source: dat5 v803,
 SCCS80,Danigala Forest hunting group,1860,SCCS803,NA,,,Source: dat5 v803,
 SCCS81,Menabe subtribe,1925,SCCS803,2,,,Source: dat5 v803,
