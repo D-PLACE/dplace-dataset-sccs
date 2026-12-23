@@ -16,8 +16,8 @@ SCCS3-NA,SCCS3,NA,Missing data,99
 SCCS3-1,SCCS3,None,None,1
 SCCS3-2,SCCS3,Non-Food Crops,Non-food Crops,2
 SCCS3-3,SCCS3,< 10%,< 10 pct,3
-SCCS3-4,SCCS3,< 50% < single source,"< 50 pct , and less than any other single source, incl. trade",4
-SCCS3-5,SCCS3,< 50% > single source,"< 50 pct , and more than any other single source, incl. trade",5
+SCCS3-4,SCCS3,< 50% < single source,"< 50 pct, and less than any other single source, incl. trade",4
+SCCS3-5,SCCS3,< 50% > single source,"< 50 pct, and more than any other single source, incl. trade",5
 SCCS3-6,SCCS3,Primarily agricultural,Primarily agricultural,6
 SCCS4-NA,SCCS4,NA,Missing data,99
 SCCS4-1,SCCS4,Non-Food,Non-food,1
@@ -42,8 +42,8 @@ SCCS6-7,SCCS6,Bovines,Bovines,7
 SCCS7-NA,SCCS7,NA,Missing data,99
 SCCS7-1,SCCS7,None,None,1
 SCCS7-2,SCCS7,< 10% Food Supply,< 10 pct food supply,2
-SCCS7-3,SCCS7,< 50% < single source,"< 50 pct , and less than any other single source, incl. trade",3
-SCCS7-4,SCCS7,< 50% > single source,"< 50 pct , and more than any other single source, incl. trade",4
+SCCS7-3,SCCS7,< 50% < single source,"< 50 pct, and less than any other single source, incl. trade",3
+SCCS7-4,SCCS7,< 50% > single source,"< 50 pct, and more than any other single source, incl. trade",4
 SCCS7-5,SCCS7,> 50%,> 50 pct,5
 SCCS8-NA,SCCS8,NA,Missing data,99
 SCCS8-1,SCCS8,Shellfish,Shellfish,1
@@ -53,8 +53,8 @@ SCCS9-NA,SCCS9,NA,Missing data,99
 SCCS9-1,SCCS9,None,None,1
 SCCS9-2,SCCS9,Not food source,Not food source,2
 SCCS9-3,SCCS9,< 10% Food Supply,< 10 pct food supply,3
-SCCS9-4,SCCS9,< 50% < single source,"< 50 pct , and less than any other single source, incl. trade",4
-SCCS9-5,SCCS9,< 50% > single source,"< 50 pct , and more than any other single source, incl. trade",5
+SCCS9-4,SCCS9,< 50% < single source,"< 50 pct, and less than any other single source, incl. trade",4
+SCCS9-5,SCCS9,< 50% > single source,"< 50 pct, and more than any other single source, incl. trade",5
 SCCS9-6,SCCS9,> 50%,> 50 pct,6
 SCCS10-NA,SCCS10,NA,Missing data,99
 SCCS10-1,SCCS10,Birds or Waterfowl,Birds or Waterfowl,1
@@ -64,8 +64,8 @@ SCCS10-4,SCCS10,Two or more of above,Two or more of above,4
 SCCS11-NA,SCCS11,NA,Missing data,99
 SCCS11-1,SCCS11,O None,None,1
 SCCS11-2,SCCS11,U Not food source,< 10 pct food supply,2
-SCCS11-3,SCCS11,S < 10% Food Supply,"< 50 pct , and less than any other single source, incl. trade",3
-SCCS11-4,SCCS11,I < 50% < single source,"< 50 pct , and more than any other single source, incl. trade",4
+SCCS11-3,SCCS11,S < 10% Food Supply,"< 50 pct, and less than any other single source, incl. trade",3
+SCCS11-4,SCCS11,I < 50% < single source,"< 50 pct, and more than any other single source, incl. trade",4
 SCCS11-5,SCCS11,D < 50% > single source,> 50 pct,5
 SCCS12-NA,SCCS12,NA,Missing data,99
 SCCS12-1,SCCS12,a  Wild Animals products,Wild Animal products,1
@@ -1498,7 +1498,7 @@ SCCS240-6,SCCS240,More than two years,Duration of more than two years,6
 SCCS241-NA,SCCS241,Missing data,Missing data,99
 SCCS241-1,SCCS241,Absent,Absent or not generally practiced,1
 SCCS241-2,SCCS241,Shortly after birth,"Performed shortly after birth, i.e., within the first two months",2
-SCCS241-3,SCCS241,Infancy ,"Performed during infancy, i.e., from two months to two years of age",3
+SCCS241-3,SCCS241,Infancy,"Performed during infancy, i.e., from two months to two years of age",3
 SCCS241-4,SCCS241,Early childhood,"Performed during early childhood, i.e., from two to five years of age",4
 SCCS241-5,SCCS241,Late childhood,"Performed during late childhood, i.e., from six to ten years of age",5
 SCCS241-6,SCCS241,Adolescence,"Performed during adolescence, i.e., from eleven to fifteen years of age",6
@@ -5514,12 +5514,12 @@ SCCS935-5,SCCS935,Men & women do not eat together; they eat  diffferent times,Me
 SCCS936-NA,SCCS936,NA,Missing data,99
 SCCS936-1,SCCS936,No ordeal reported but may be a change in physical outlook,"There is no ordeal reported although there may be a change in physical appearance, living arrangements, or name",1
 SCCS936-2,SCCS936,"Slight ordeal, a relaxed period of seclusion, eating taboos","Three is a slight ordeal involved, e.g., a very short or relaxed period of seclusion, a few minor eating taboos, etc",2
-SCCS936-3,SCCS936,"Moderate ordeal,strict seclusion ,restraint of movement,","There is a moderate ordeal involved, e.g., a strict period of seclusion, restaints on movement, numerous eating taboos, etc",3
+SCCS936-3,SCCS936,"Moderate ordeal, strict seclusion, restraint of movement,","There is a moderate ordeal involved, e.g., a strict period of seclusion, restaints on movement, numerous eating taboos, etc",3
 SCCS936-4,SCCS936,"Severe ordeal,painful physical operation.lenghty seclusion","There is a severe ordeal involved, e.g., a painful physical operation such as clitoridectomy, a lengthy seclusion with numerous taboos on movement, eating and social contacts, etc",4
 SCCS937-NA,SCCS937,NA,Missing data,99
 SCCS937-1,SCCS937,There is no celebration of any kind,There is no celebration of any kind,1
 SCCS937-2,SCCS937,"There is a small celebration, the family group has a party","There is a small celebration, e.g., the family group has a party",2
-SCCS937-3,SCCS937,"Moderate party,family,friends have a feast ,dance,give gifts","There is a moderate celebration, e.g., family, friends, and/or small kin group have a feast, dance, give gifts",3
+SCCS937-3,SCCS937,"Moderate party, family, friends have a feast, dance, give gifts","There is a moderate celebration, e.g., family, friends, and/or small kin group have a feast, dance, give gifts",3
 SCCS937-4,SCCS937,"Elaborate celebration,community,kin group celebrate a while","There is an elaborate celebration, e.g., the community, a large kin group, or other large social grouping celebrate or a smaller group has a celebration for an extended period of time",4
 SCCS938-NA,SCCS938,NA,Missing data,99
 SCCS938-1,SCCS938,"Not especially significant beyond change in dress, name, etc","It is not thought to be especially significant beyond a change in dress, name, etc",1
@@ -5768,7 +5768,7 @@ SCCS972-2,SCCS972,The prospective spouse is consulted,The prospective spouse is 
 SCCS972-3,SCCS972,The prospective spouse is not consulted,The prospective spouse is not consulted,3
 SCCS973-NA,SCCS973,NA,Missing data,99
 SCCS973-1,SCCS973,No celebration,There is no celebration,1
-SCCS973-2,SCCS973, Small celebration,"There is a small celebration, e.g., a minor acknowledgement or exchange of gifts",2
+SCCS973-2,SCCS973,Small celebration,"There is a small celebration, e.g., a minor acknowledgement or exchange of gifts",2
 SCCS973-3,SCCS973,Moderate celebration,"There is a moderate celebration, e.g., a feast, dancing, dramatic performances, or extensive gift exchange",3
 SCCS973-4,SCCS973,Elaborate celebration,"There is an elaborate celebration, e.g., it lasts a long period of time, is characterized by lavish dress, has elaborate performances, etc",4
 SCCS974-NA,SCCS974,NA,Missing data,99
@@ -6018,7 +6018,7 @@ SCCS1117-2,SCCS1117,"Civil War, in absence of fueding or other internal wars","C
 SCCS1118-NA,SCCS1118,NA,Missing data,99
 SCCS1118-1,SCCS1118,Yes,Yes (DRW),1
 SCCS1119-NA,SCCS1119,NA,Missing data,99
-SCCS1119-0,SCCS1119, No,No,0
+SCCS1119-0,SCCS1119,No,No,0
 SCCS1119-1,SCCS1119,Yes,Yes,1
 SCCS1120-NA,SCCS1120,NA,Missing data,99
 SCCS1120-0,SCCS1120,Absent,Absent,0
@@ -6931,7 +6931,7 @@ SCCS1321-1,SCCS1321,"Yes, Children do this","Yes, Children do this (codes not or
 SCCS1321-2,SCCS1321,"No, Children do not do this","No, Children do not do this",2
 SCCS1322-NA,SCCS1322,NA,Missing data,99
 SCCS1322-0,SCCS1322,Activity not present,Activity not present,0
-SCCS1322-1,SCCS1322,"Yes, Children do this","Yes , Children do this",1
+SCCS1322-1,SCCS1322,"Yes, Children do this","Yes, Children do this",1
 SCCS1322-2,SCCS1322,"No, Children do not do this","No, Children do not do this",2
 SCCS1323-NA,SCCS1323,NA,Missing data,99
 SCCS1323-0,SCCS1323,Activity not present,Activity not present,0

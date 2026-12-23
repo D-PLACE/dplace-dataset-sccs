@@ -16,8 +16,8 @@ SCCS3,NA,Missing data,NA
 SCCS3,1,None,None
 SCCS3,2,Non-food Crops,Non-Food Crops
 SCCS3,3,< 10 pct,< 10%
-SCCS3,4,"< 50 pct , and less than any other single source, incl. trade",< 50% < single source
-SCCS3,5,"< 50 pct , and more than any other single source, incl. trade",< 50% > single source
+SCCS3,4,"< 50 pct, and less than any other single source, incl. trade",< 50% < single source
+SCCS3,5,"< 50 pct, and more than any other single source, incl. trade",< 50% > single source
 SCCS3,6,Primarily agricultural,Primarily agricultural
 SCCS4,NA,Missing data,NA
 SCCS4,1,Non-food,Non-Food
@@ -42,8 +42,8 @@ SCCS6,7,Bovines,Bovines
 SCCS7,NA,Missing data,NA
 SCCS7,1,None,None
 SCCS7,2,< 10 pct food supply,< 10% Food Supply
-SCCS7,3,"< 50 pct , and less than any other single source, incl. trade",< 50% < single source
-SCCS7,4,"< 50 pct , and more than any other single source, incl. trade",< 50% > single source
+SCCS7,3,"< 50 pct, and less than any other single source, incl. trade",< 50% < single source
+SCCS7,4,"< 50 pct, and more than any other single source, incl. trade",< 50% > single source
 SCCS7,5,> 50 pct,> 50%
 SCCS8,NA,Missing data,NA
 SCCS8,1,Shellfish,Shellfish
@@ -53,8 +53,8 @@ SCCS9,NA,Missing data,NA
 SCCS9,1,None,None
 SCCS9,2,Not food source,Not food source
 SCCS9,3,< 10 pct food supply,< 10% Food Supply
-SCCS9,4,"< 50 pct , and less than any other single source, incl. trade",< 50% < single source
-SCCS9,5,"< 50 pct , and more than any other single source, incl. trade",< 50% > single source
+SCCS9,4,"< 50 pct, and less than any other single source, incl. trade",< 50% < single source
+SCCS9,5,"< 50 pct, and more than any other single source, incl. trade",< 50% > single source
 SCCS9,6,> 50 pct,> 50%
 SCCS10,NA,Missing data,NA
 SCCS10,1,Birds or Waterfowl,Birds or Waterfowl
@@ -64,8 +64,8 @@ SCCS10,4,Two or more of above,Two or more of above
 SCCS11,NA,Missing data,NA
 SCCS11,1,None,O None
 SCCS11,2,< 10 pct food supply,U Not food source
-SCCS11,3,"< 50 pct , and less than any other single source, incl. trade",S < 10% Food Supply
-SCCS11,4,"< 50 pct , and more than any other single source, incl. trade",I < 50% < single source
+SCCS11,3,"< 50 pct, and less than any other single source, incl. trade",S < 10% Food Supply
+SCCS11,4,"< 50 pct, and more than any other single source, incl. trade",I < 50% < single source
 SCCS11,5,> 50 pct,D < 50% > single source
 SCCS12,NA,Missing data,NA
 SCCS12,1,Wild Animal products,a  Wild Animals products
@@ -1498,7 +1498,7 @@ SCCS240,6,Duration of more than two years,More than two years
 SCCS241,NA,Missing data,Missing data
 SCCS241,1,Absent or not generally practiced,Absent
 SCCS241,2,"Performed shortly after birth, i.e., within the first two months",Shortly after birth
-SCCS241,3,"Performed during infancy, i.e., from two months to two years of age",Infancy 
+SCCS241,3,"Performed during infancy, i.e., from two months to two years of age",Infancy
 SCCS241,4,"Performed during early childhood, i.e., from two to five years of age",Early childhood
 SCCS241,5,"Performed during late childhood, i.e., from six to ten years of age",Late childhood
 SCCS241,6,"Performed during adolescence, i.e., from eleven to fifteen years of age",Adolescence
@@ -5533,12 +5533,12 @@ SCCS935,5,Men and women do not eat together; the separation is accomplished by t
 SCCS936,NA,Missing data,NA
 SCCS936,1,"There is no ordeal reported although there may be a change in physical appearance, living arrangements, or name",No ordeal reported but may be a change in physical outlook
 SCCS936,2,"Three is a slight ordeal involved, e.g., a very short or relaxed period of seclusion, a few minor eating taboos, etc","Slight ordeal, a relaxed period of seclusion, eating taboos"
-SCCS936,3,"There is a moderate ordeal involved, e.g., a strict period of seclusion, restaints on movement, numerous eating taboos, etc","Moderate ordeal,strict seclusion ,restraint of movement,"
+SCCS936,3,"There is a moderate ordeal involved, e.g., a strict period of seclusion, restaints on movement, numerous eating taboos, etc","Moderate ordeal, strict seclusion, restraint of movement,"
 SCCS936,4,"There is a severe ordeal involved, e.g., a painful physical operation such as clitoridectomy, a lengthy seclusion with numerous taboos on movement, eating and social contacts, etc","Severe ordeal,painful physical operation.lenghty seclusion"
 SCCS937,NA,Missing data,NA
 SCCS937,1,There is no celebration of any kind,There is no celebration of any kind
 SCCS937,2,"There is a small celebration, e.g., the family group has a party","There is a small celebration, the family group has a party"
-SCCS937,3,"There is a moderate celebration, e.g., family, friends, and/or small kin group have a feast, dance, give gifts","Moderate party,family,friends have a feast ,dance,give gifts"
+SCCS937,3,"There is a moderate celebration, e.g., family, friends, and/or small kin group have a feast, dance, give gifts","Moderate party, family, friends have a feast, dance, give gifts"
 SCCS937,4,"There is an elaborate celebration, e.g., the community, a large kin group, or other large social grouping celebrate or a smaller group has a celebration for an extended period of time","Elaborate celebration,community,kin group celebrate a while"
 SCCS938,NA,Missing data,NA
 SCCS938,1,"It is not thought to be especially significant beyond a change in dress, name, etc","Not especially significant beyond change in dress, name, etc"
@@ -5787,7 +5787,7 @@ SCCS972,2,The prospective spouse is consulted,The prospective spouse is consulte
 SCCS972,3,The prospective spouse is not consulted,The prospective spouse is not consulted
 SCCS973,NA,Missing data,NA
 SCCS973,1,There is no celebration,No celebration
-SCCS973,2,"There is a small celebration, e.g., a minor acknowledgement or exchange of gifts", Small celebration
+SCCS973,2,"There is a small celebration, e.g., a minor acknowledgement or exchange of gifts",Small celebration
 SCCS973,3,"There is a moderate celebration, e.g., a feast, dancing, dramatic performances, or extensive gift exchange",Moderate celebration
 SCCS973,4,"There is an elaborate celebration, e.g., it lasts a long period of time, is characterized by lavish dress, has elaborate performances, etc",Elaborate celebration
 SCCS974,NA,Missing data,NA
@@ -6037,7 +6037,7 @@ SCCS1117,2,"Civil War, in the absense of feuding or other types of internal war 
 SCCS1118,NA,Missing data,NA
 SCCS1118,1,Yes (DRW),Yes
 SCCS1119,NA,Missing data,NA
-SCCS1119,0,No, No
+SCCS1119,0,No,No
 SCCS1119,1,Yes,Yes
 SCCS1120,NA,Missing data,NA
 SCCS1120,0,Absent,Absent
@@ -6950,7 +6950,7 @@ SCCS1321,1,"Yes, Children do this (codes not ordered)","Yes, Children do this"
 SCCS1321,2,"No, Children do not do this","No, Children do not do this"
 SCCS1322,NA,Missing data,NA
 SCCS1322,0,Activity not present,Activity not present
-SCCS1322,1,"Yes , Children do this","Yes, Children do this"
+SCCS1322,1,"Yes, Children do this","Yes, Children do this"
 SCCS1322,2,"No, Children do not do this","No, Children do not do this"
 SCCS1323,NA,Missing data,NA
 SCCS1323,0,Activity not present,Activity not present
